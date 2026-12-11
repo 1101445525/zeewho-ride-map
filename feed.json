@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "Ride Map 骑行地图",
+  "themes": [
+    {
+      "id": "ride-map.navigation",
+      "name": "全屏骑行地图",
+      "version": "1.0.0",
+      "author": "Ride Map",
+      "description": "导航时使用全屏高德地图与左上方车速表，巡航时显示车速、里程、电量与续航。",
+      "shortTag": "骑行地图",
+      "downloadUrl": "https://raw.githubusercontent.com/1101445525/zeewho-ride-map/main/dist/ride-map-1.0.0.zip",
+      "sizeBytes": 36383,
+      "sha256": "f6be6f9f335046277dec470acaf60dbd309ffb29d32da282a98cebf21f7e6d27",
+      "previewUrl": "https://raw.githubusercontent.com/1101445525/zeewho-ride-map/main/themes/ride-map.navigation/preview.png"
+    }
+  ]
+}

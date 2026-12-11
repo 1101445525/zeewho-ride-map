@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ride-map.navigation",
+  "name": "全屏骑行地图",
+  "version": "1.0.0",
+  "minApiVersion": 1,
+  "author": "Ride Map",
+  "shortTag": "骑行地图",
+  "description": "导航时使用全屏高德地图与左上方车速表，巡航时显示车速、里程、电量与续航。",
+  "appearance": "light",
+  "preview": "preview.png",
+  "tags": ["navigation", "minimal"],
+  "layoutMode": "responsive",
+  "capabilities": {
+    "supportsNavigation": true,
+    "usesMapBackdrop": true,
+    "continuousDynamic": false,
+    "preferredFps": 10
+  }
+}
